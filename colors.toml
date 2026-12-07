@@ -1,0 +1,114 @@
+# Luciole palette: Dracula
+# Save as ~/.config/luciole/colors.toml
+#
+# Mapping: purple #bd93f9 = primary, pink #ff79c6 = secondary (and hover),
+# cyan #8be9fd = tertiary, red #ff5555 = error, background #282a36,
+# current line / selection #44475a, comment #6272a4, foreground #f8f8f2.
+
+# Automatic (same as Dark)
+[colors]
+primary = "#bd93f9"
+on_primary = "#282a36"
+primary_container = "#44475a"
+on_primary_container = "#bd93f9"
+
+secondary = "#ff79c6"
+on_secondary = "#282a36"
+secondary_container = "#44475a"
+on_secondary_container = "#ff79c6"
+
+tertiary = "#8be9fd"
+on_tertiary = "#282a36"
+tertiary_container = "#44475a"
+on_tertiary_container = "#8be9fd"
+
+error = "#ff5555"
+on_error = "#282a36"
+error_container = "#5c2b34"
+on_error_container = "#ff9999"
+
+surface = "#282a36"
+surface_container_low = "#2d2f3d"
+surface_container = "#343746"
+surface_container_high = "#3b3e50"
+surface_container_highest = "#44475a"
+on_surface = "#f8f8f2"
+on_surface_variant = "#c0c3d6"
+
+outline_variant = "#6272a4"
+hover = "#ff79c6"
+on_hover = "#282a36"
+shadow = "#000000"
+scrim = "#000000"
+
+# Dark
+[dark]
+primary = "#bd93f9"
+on_primary = "#282a36"
+primary_container = "#44475a"
+on_primary_container = "#bd93f9"
+
+secondary = "#ff79c6"
+on_secondary = "#282a36"
+secondary_container = "#44475a"
+on_secondary_container = "#ff79c6"
+
+tertiary = "#8be9fd"
+on_tertiary = "#282a36"
+tertiary_container = "#44475a"
+on_tertiary_container = "#8be9fd"
+
+error = "#ff5555"
+on_error = "#282a36"
+error_container = "#5c2b34"
+on_error_container = "#ff9999"
+
+surface = "#282a36"
+surface_container_low = "#2d2f3d"
+surface_container = "#343746"
+surface_container_high = "#3b3e50"
+surface_container_highest = "#44475a"
+on_surface = "#f8f8f2"
+on_surface_variant = "#c0c3d6"
+
+outline_variant = "#6272a4"
+hover = "#ff79c6"
+on_hover = "#282a36"
+shadow = "#000000"
+scrim = "#000000"
+
+# Light (based on Dracula's light variant, Alucard)
+[light]
+primary = "#644ac9"
+on_primary = "#ffffff"
+primary_container = "#dcd3f8"
+on_primary_container = "#3a2a85"
+
+secondary = "#a3144d"
+on_secondary = "#ffffff"
+secondary_container = "#f8d5e3"
+on_secondary_container = "#6e0d33"
+
+tertiary = "#036a96"
+on_tertiary = "#ffffff"
+tertiary_container = "#cfe8f3"
+on_tertiary_container = "#02435f"
+
+error = "#cb3a2a"
+on_error = "#ffffff"
+error_container = "#fbd9d4"
+on_error_container = "#7a1f15"
+
+surface = "#fffbeb"
+surface_container_low = "#f7f3e3"
+surface_container = "#f0ecdb"
+surface_container_high = "#e9e5d4"
+surface_container_highest = "#e2dece"
+on_surface = "#1f1f1f"
+on_surface_variant = "#55513c"
+
+outline_variant = "#cfcfde"
+hover = "#a3144d"
+on_hover = "#ffffff"
+shadow = "#000000"
+scrim = "#000000"
